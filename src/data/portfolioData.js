@@ -79,7 +79,7 @@ export const statsData = [
 
 export const experienceData = [
   {
-    role: 'Trainee Full Stack Developer',
+    role: 'Full Stack Engineer',
     company: 'Lumina Datamatics',
     location: 'Chennai, India',
     period: 'Aug 2026 - Present',
